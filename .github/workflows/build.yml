@@ -27,3 +27,8 @@ jobs:
 
       - name: Run application
         run: python app.py
+      
+      - name: Build Docker image
+      - run: docker build -t experiment7:latest .
+  
+      
